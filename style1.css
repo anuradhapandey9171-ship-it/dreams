@@ -1,0 +1,606 @@
+
+/* ===============================
+   DREAMNEST REAL ESTATE
+   Complete Website CSS
+================================ */
+
+/* GOOGLE FONT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #5b5bd6;
+    --primary-dark: #4545b5;
+    --light-bg: #f6f7fb;
+    --dark: #172033;
+    --text-muted: #777;
+    --white: #ffffff;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+
+.navbar {
+    padding: 16px 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    letter-spacing: -1px;
+    color: var(--dark);
+}
+
+.navbar-brand span {
+    color: var(--primary);
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #555;
+    margin: 0 8px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary);
+}
+
+.navbar .btn {
+    font-weight: 500;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* ===============================
+   HERO SECTION
+================================ */
+
+.hero-section {
+    padding: 90px 0 120px;
+    background: linear-gradient(
+        135deg,
+        #f8f8ff,
+        #eef0ff
+    );
+}
+
+.hero-section h1 {
+    line-height: 1.25;
+    letter-spacing: -1.5px;
+}
+
+.hero-section p {
+    line-height: 1.9;
+    max-width: 520px;
+}
+
+.hero-section .badge {
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+    transition: 0.5s;
+}
+
+.hero-image img:hover {
+    transform: scale(1.02);
+}
+
+/* ===============================
+   SEARCH SECTION
+================================ */
+
+.search-section {
+    margin-top: -55px;
+    position: relative;
+    z-index: 10;
+}
+
+.search-box {
+    border: 1px solid #eee;
+}
+
+.search-box .form-control,
+.search-box .form-select {
+    padding: 13px 15px;
+    border-radius: 10px;
+    border-color: #e5e5e5;
+}
+
+.search-box .form-control:focus,
+.search-box .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(91, 91, 214, 0.1);
+}
+
+.search-box label {
+    color: var(--dark);
+}
+
+/* ===============================
+   SECTION HEADINGS
+================================ */
+
+section h2 {
+    letter-spacing: -1px;
+}
+
+section .text-primary {
+    color: var(--primary) !important;
+}
+
+/* ===============================
+   CATEGORY CARDS
+================================ */
+
+.category-card {
+    background-color: var(--white);
+    border: 1px solid #eee;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    height: 100%;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(91, 91, 214, 0.12) !important;
+    border-color: var(--primary);
+}
+
+.category-card i {
+    transition: 0.3s;
+}
+
+.category-card:hover i {
+    transform: scale(1.15);
+}
+
+/* ===============================
+   PROPERTY SECTION
+================================ */
+
+#properties {
+    background-color: var(--light-bg);
+}
+
+.property-card {
+    overflow: hidden;
+    border: 1px solid #eee;
+    height: 100%;
+    transition: all 0.35s ease;
+}
+
+.property-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1) !important;
+}
+
+.property-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.property-image img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.property-card:hover .property-image img {
+    transform: scale(1.08);
+}
+
+.property-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: var(--primary);
+    color: white;
+    padding: 7px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 30px;
+}
+
+/* ===============================
+   FAVORITE BUTTON
+================================ */
+
+.favorite-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: white;
+    color: #555;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.favorite-btn:hover {
+    background-color: #ffe8ee;
+    color: #e63963;
+    transform: scale(1.1);
+}
+
+.favorite-btn.active {
+    background-color: #ffe8ee;
+    color: #e63963;
+}
+
+/* ===============================
+   PROPERTY DETAILS
+================================ */
+
+.property-card h4 {
+    font-size: 22px;
+}
+
+.property-card h5 {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.property-card p {
+    font-size: 14px;
+}
+
+.property-card .border-top {
+    border-color: #eee !important;
+}
+
+.property-card .d-flex span {
+    font-size: 12px;
+}
+
+/* ===============================
+   ABOUT SECTION
+================================ */
+
+#about img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+#about p {
+    line-height: 1.8;
+}
+
+/* ===============================
+   SERVICES
+================================ */
+
+.service-card {
+    height: 100%;
+    border: 1px solid #eee;
+    transition: 0.35s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(91, 91, 214, 0.1) !important;
+}
+
+.service-card i {
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.service-card:hover i {
+    transform: rotate(-5deg) scale(1.1);
+}
+
+.service-card h5 {
+    font-weight: 600;
+}
+
+/* ===============================
+   TESTIMONIALS
+================================ */
+
+.testimonial-card {
+    height: 100%;
+    background-color: white;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08) !important;
+}
+
+.testimonial-card p {
+    line-height: 1.8;
+}
+
+/* ===============================
+   CONTACT SECTION
+================================ */
+
+#contact .form-control,
+#contact .form-select {
+    padding: 13px 15px;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
+}
+
+#contact .form-control:focus,
+#contact .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(91, 91, 214, 0.1);
+}
+
+#contact textarea {
+    resize: vertical;
+}
+
+#contact label {
+    font-weight: 500;
+    color: var(--dark);
+}
+
+/* ===============================
+   FOOTER
+================================ */
+
+.footer-section {
+    background-color: #172033 !important;
+}
+
+.footer-section h3 span {
+    color: var(--primary);
+}
+
+.footer-section a {
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: var(--primary) !important;
+}
+
+.social-links a {
+    font-size: 20px;
+    display: inline-block;
+}
+
+.social-links a:hover {
+    transform: translateY(-4px);
+}
+
+.footer-section .form-control {
+    border: none;
+    padding: 12px;
+}
+
+.footer-section .btn {
+    padding: 12px 18px;
+}
+
+/* ===============================
+   MODAL
+================================ */
+
+.modal-content {
+    border: none;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+    border-bottom: 1px solid #eee;
+}
+
+.modal-title {
+    color: var(--dark);
+}
+
+/* ===============================
+   ANIMATIONS
+================================ */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-section h1,
+.hero-section p,
+.hero-section .btn {
+    animation: fadeUp 0.8s ease;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        padding: 70px 0 100px;
+    }
+
+    .hero-section h1 {
+        font-size: 42px;
+    }
+
+    .hero-image img {
+        height: 400px;
+    }
+
+    .search-section {
+        margin-top: -40px;
+    }
+
+    .navbar .btn {
+        margin-top: 15px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        padding: 55px 0 85px;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 34px;
+    }
+
+    .hero-section p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-section .btn {
+        margin-bottom: 10px;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .search-section {
+        margin-top: -30px;
+    }
+
+    .search-box {
+        padding: 20px !important;
+    }
+
+    .property-image img {
+        height: 220px;
+    }
+
+    #about img {
+        height: 300px;
+    }
+
+    section {
+        padding-top: 55px !important;
+        padding-bottom: 55px !important;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero-section h1 {
+        font-size: 29px;
+    }
+
+    .hero-section .btn {
+        font-size: 14px;
+        padding: 10px 18px !important;
+    }
+
+    .property-card h4 {
+        font-size: 20px;
+    }
+
+    .property-card .d-flex span {
+        font-size: 10px;
+    }
+
+    .category-card {
+        padding: 20px !important;
+    }
+
+}
+
+/* ===============================
+   HIDDEN PROPERTY
+================================ */
+
+.property-item.hidden {
+    display: none;
+}
+
+/* ===============================
+   SCROLLBAR
+================================ */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-dark);
+}
