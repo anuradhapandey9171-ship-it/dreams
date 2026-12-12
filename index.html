@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,16 +9,13 @@
     <title>DreamNest | Real Estate</title>
 
     <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Bootstrap Icons -->
-    <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style1.css">
@@ -33,14 +30,12 @@
 
     <div class="container">
 
-        <a class="navbar-brand fw-bold fs-3" href="#">
+        <a class="navbar-brand fw-bold fs-3" href="#home">
             <span class="text-primary">Dream</span>Nest
         </a>
 
-        <button class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarMenu">
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarMenu">
 
             <span class="navbar-toggler-icon"></span>
 
@@ -67,14 +62,10 @@
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
+                    <a class="nav-link" href="#services">Services</a>
                 </li>
 
             </ul>
-
-            <a href="#contact" class="btn btn-primary rounded-pill px-4">
-                Get In Touch
-            </a>
 
         </div>
 
@@ -123,41 +114,31 @@
                 <div class="row mt-5">
 
                     <div class="col-4">
-
                         <h3 class="fw-bold">500+</h3>
-
                         <p class="text-muted">Properties</p>
-
                     </div>
 
                     <div class="col-4">
-
                         <h3 class="fw-bold">300+</h3>
-
                         <p class="text-muted">Happy Clients</p>
-
                     </div>
 
                     <div class="col-4">
-
                         <h3 class="fw-bold">50+</h3>
-
                         <p class="text-muted">Agents</p>
-
                     </div>
 
                 </div>
 
             </div>
 
-
             <div class="col-lg-6 mt-4 mt-lg-0">
 
                 <div class="hero-image">
 
                     <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80"
-                         class="img-fluid rounded-4"
-                         alt="Beautiful modern house">
+                        class="img-fluid rounded-4"
+                        alt="Beautiful modern house">
 
                 </div>
 
@@ -182,65 +163,48 @@
 
                 <div class="col-md-3">
 
-                    <label class="form-label fw-semibold">
-                        Location
-                    </label>
+                    <label class="form-label fw-semibold">Location</label>
 
-                    <input type="text"
-                           id="searchLocation"
-                           class="form-control"
-                           placeholder="Enter city or location">
+                    <input type="text" id="searchLocation"
+                        class="form-control"
+                        placeholder="Enter city or location">
 
                 </div>
 
-
                 <div class="col-md-3">
 
-                    <label class="form-label fw-semibold">
-                        Property Type
-                    </label>
+                    <label class="form-label fw-semibold">Property Type</label>
 
                     <select id="searchType" class="form-select">
 
                         <option value="all">All Properties</option>
-
                         <option value="house">House</option>
-
                         <option value="apartment">Apartment</option>
-
                         <option value="villa">Villa</option>
 
                     </select>
 
                 </div>
 
-
                 <div class="col-md-3">
 
-                    <label class="form-label fw-semibold">
-                        Price Range
-                    </label>
+                    <label class="form-label fw-semibold">Price Range</label>
 
                     <select id="searchPrice" class="form-select">
 
                         <option value="all">Any Price</option>
-
                         <option value="0-5000000">Under ₹50 Lakh</option>
-
                         <option value="5000000-10000000">₹50 Lakh - ₹1 Crore</option>
-
                         <option value="10000000-50000000">Above ₹1 Crore</option>
 
                     </select>
 
                 </div>
 
-
                 <div class="col-md-3">
 
-                    <button type="button"
-                            class="btn btn-primary w-100"
-                            onclick="searchProperties()">
+                    <button type="button" class="btn btn-primary w-100"
+                        onclick="searchProperties()">
 
                         <i class="bi bi-search"></i>
                         Search Property
@@ -266,13 +230,9 @@
 
         <div class="text-center mb-5">
 
-            <span class="text-primary fw-semibold">
-                PROPERTY CATEGORIES
-            </span>
+            <span class="text-primary fw-semibold">PROPERTY CATEGORIES</span>
 
-            <h2 class="fw-bold mt-2">
-                Explore By Property Type
-            </h2>
+            <h2 class="fw-bold mt-2">Explore By Property Type</h2>
 
             <p class="text-muted">
                 Find the perfect property that matches your needs.
@@ -280,78 +240,50 @@
 
         </div>
 
-
         <div class="row g-4">
 
             <div class="col-6 col-md-3">
-
                 <div class="category-card text-center p-4 rounded-4 shadow-sm"
-                     onclick="filterCategory('house')">
+                    onclick="filterCategory('house')">
 
                     <i class="bi bi-house-door fs-1 text-primary"></i>
-
                     <h5 class="mt-3">Houses</h5>
-
-                    <p class="text-muted mb-0">
-                        120 Properties
-                    </p>
+                    <p class="text-muted mb-0">120 Properties</p>
 
                 </div>
-
             </div>
 
-
             <div class="col-6 col-md-3">
-
                 <div class="category-card text-center p-4 rounded-4 shadow-sm"
-                     onclick="filterCategory('apartment')">
+                    onclick="filterCategory('apartment')">
 
                     <i class="bi bi-building fs-1 text-primary"></i>
-
                     <h5 class="mt-3">Apartments</h5>
-
-                    <p class="text-muted mb-0">
-                        95 Properties
-                    </p>
+                    <p class="text-muted mb-0">95 Properties</p>
 
                 </div>
-
             </div>
 
-
             <div class="col-6 col-md-3">
-
                 <div class="category-card text-center p-4 rounded-4 shadow-sm"
-                     onclick="filterCategory('villa')">
+                    onclick="filterCategory('villa')">
 
                     <i class="bi bi-houses fs-1 text-primary"></i>
-
                     <h5 class="mt-3">Villas</h5>
-
-                    <p class="text-muted mb-0">
-                        75 Properties
-                    </p>
+                    <p class="text-muted mb-0">75 Properties</p>
 
                 </div>
-
             </div>
 
-
             <div class="col-6 col-md-3">
-
                 <div class="category-card text-center p-4 rounded-4 shadow-sm"
-                     onclick="filterCategory('all')">
+                    onclick="filterCategory('all')">
 
                     <i class="bi bi-grid fs-1 text-primary"></i>
-
                     <h5 class="mt-3">All Properties</h5>
-
-                    <p class="text-muted mb-0">
-                        Explore All
-                    </p>
+                    <p class="text-muted mb-0">Explore All</p>
 
                 </div>
-
             </div>
 
         </div>
@@ -371,13 +303,9 @@
 
             <div>
 
-                <span class="text-primary fw-semibold">
-                    OUR PROPERTIES
-                </span>
+                <span class="text-primary fw-semibold">OUR PROPERTIES</span>
 
-                <h2 class="fw-bold mt-2">
-                    Featured Properties
-                </h2>
+                <h2 class="fw-bold mt-2">Featured Properties</h2>
 
                 <p class="text-muted">
                     Discover our handpicked properties.
@@ -385,36 +313,21 @@
 
             </div>
 
-
             <div>
 
                 <button class="btn btn-outline-primary rounded-pill me-2"
-                        onclick="filterCategory('all')">
-
-                    All
-
-                </button>
+                    onclick="filterCategory('all')">All</button>
 
                 <button class="btn btn-outline-primary rounded-pill me-2"
-                        onclick="filterCategory('house')">
-
-                    Houses
-
-                </button>
+                    onclick="filterCategory('house')">Houses</button>
 
                 <button class="btn btn-outline-primary rounded-pill"
-                        onclick="filterCategory('apartment')">
-
-                    Apartments
-
-                </button>
+                    onclick="filterCategory('apartment')">Apartments</button>
 
             </div>
 
         </div>
 
-
-        <!-- PROPERTY GRID -->
 
         <div class="row g-4" id="propertyGrid">
 
@@ -422,71 +335,44 @@
             <!-- PROPERTY 1 -->
 
             <div class="col-md-6 col-lg-4 property-item"
-                 data-category="house"
-                 data-location="delhi"
-                 data-price="8500000">
+                data-category="house" data-location="delhi" data-price="8500000">
 
                 <div class="property-card bg-white rounded-4 shadow-sm">
 
                     <div class="property-image">
 
                         <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
-                             class="img-fluid"
-                             alt="Luxury house">
+                            class="img-fluid" alt="Luxury house">
 
-                        <span class="property-badge">
-                            For Sale
-                        </span>
+                        <span class="property-badge">For Sale</span>
 
-                        <button class="favorite-btn"
-                                onclick="toggleFavorite(this)">
-
+                        <button class="favorite-btn" onclick="toggleFavorite(this)">
                             <i class="bi bi-heart"></i>
-
                         </button>
 
                     </div>
 
-
                     <div class="p-4">
 
-                        <h4 class="text-primary fw-bold">
-                            ₹85,00,000
-                        </h4>
+                        <h4 class="text-primary fw-bold">₹85,00,000</h4>
 
-                        <h5 class="mt-2">
-                            Luxury Family House
-                        </h5>
+                        <h5 class="mt-2">Luxury Family House</h5>
 
                         <p class="text-muted">
-                            <i class="bi bi-geo-alt"></i>
-                            Delhi, India
+                            <i class="bi bi-geo-alt"></i> Delhi, India
                         </p>
 
                         <div class="d-flex justify-content-between text-muted border-top pt-3">
 
-                            <span>
-                                <i class="bi bi-house"></i>
-                                4 Beds
-                            </span>
-
-                            <span>
-                                <i class="bi bi-droplet"></i>
-                                3 Baths
-                            </span>
-
-                            <span>
-                                <i class="bi bi-arrows-fullscreen"></i>
-                                2400 sqft
-                            </span>
+                            <span><i class="bi bi-house"></i> 4 Beds</span>
+                            <span><i class="bi bi-droplet"></i> 3 Baths</span>
+                            <span><i class="bi bi-arrows-fullscreen"></i> 2400 sqft</span>
 
                         </div>
 
                         <button class="btn btn-primary w-100 mt-3"
-                                onclick="viewProperty('Luxury Family House','₹85,00,000','Delhi, India','4 Bedrooms, 3 Bathrooms, 2400 sqft')">
-
+                            onclick="viewProperty('Luxury Family House','₹85,00,000','Delhi, India','4 Bedrooms, 3 Bathrooms, 2400 sqft')">
                             View Details
-
                         </button>
 
                     </div>
@@ -496,75 +382,47 @@
             </div>
 
 
-
             <!-- PROPERTY 2 -->
 
             <div class="col-md-6 col-lg-4 property-item"
-                 data-category="apartment"
-                 data-location="gurgaon"
-                 data-price="6500000">
+                data-category="apartment" data-location="gurgaon" data-price="6500000">
 
                 <div class="property-card bg-white rounded-4 shadow-sm">
 
                     <div class="property-image">
 
                         <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
-                             class="img-fluid"
-                             alt="Modern apartment">
+                            class="img-fluid" alt="Modern apartment">
 
-                        <span class="property-badge">
-                            For Sale
-                        </span>
+                        <span class="property-badge">For Sale</span>
 
-                        <button class="favorite-btn"
-                                onclick="toggleFavorite(this)">
-
+                        <button class="favorite-btn" onclick="toggleFavorite(this)">
                             <i class="bi bi-heart"></i>
-
                         </button>
 
                     </div>
 
-
                     <div class="p-4">
 
-                        <h4 class="text-primary fw-bold">
-                            ₹65,00,000
-                        </h4>
+                        <h4 class="text-primary fw-bold">₹65,00,000</h4>
 
-                        <h5 class="mt-2">
-                            Modern Apartment
-                        </h5>
+                        <h5 class="mt-2">Modern Apartment</h5>
 
                         <p class="text-muted">
-                            <i class="bi bi-geo-alt"></i>
-                            Gurgaon, India
+                            <i class="bi bi-geo-alt"></i> Gurgaon, India
                         </p>
 
                         <div class="d-flex justify-content-between text-muted border-top pt-3">
 
-                            <span>
-                                <i class="bi bi-house"></i>
-                                3 Beds
-                            </span>
-
-                            <span>
-                                <i class="bi bi-droplet"></i>
-                                2 Baths
-                            </span>
-
-                            <span>
-                                <i class="bi bi-arrows-fullscreen"></i>
-                                1800 sqft
-                            </span>
+                            <span><i class="bi bi-house"></i> 3 Beds</span>
+                            <span><i class="bi bi-droplet"></i> 2 Baths</span>
+                            <span><i class="bi bi-arrows-fullscreen"></i> 1800 sqft</span>
 
                         </div>
 
                         <button class="btn btn-primary w-100 mt-3"
-                                onclick="viewProperty('Modern Apartment','₹65,00,000','Gurgaon, India','3 Bedrooms, 2 Bathrooms, 1800 sqft')">
-
+                            onclick="viewProperty('Modern Apartment','₹65,00,000','Gurgaon, India','3 Bedrooms, 2 Bathrooms, 1800 sqft')">
                             View Details
-
                         </button>
 
                     </div>
@@ -574,75 +432,47 @@
             </div>
 
 
-
             <!-- PROPERTY 3 -->
 
             <div class="col-md-6 col-lg-4 property-item"
-                 data-category="villa"
-                 data-location="noida"
-                 data-price="15000000">
+                data-category="villa" data-location="noida" data-price="15000000">
 
                 <div class="property-card bg-white rounded-4 shadow-sm">
 
                     <div class="property-image">
 
                         <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80"
-                             class="img-fluid"
-                             alt="Luxury villa">
+                            class="img-fluid" alt="Luxury villa">
 
-                        <span class="property-badge">
-                            For Sale
-                        </span>
+                        <span class="property-badge">For Sale</span>
 
-                        <button class="favorite-btn"
-                                onclick="toggleFavorite(this)">
-
+                        <button class="favorite-btn" onclick="toggleFavorite(this)">
                             <i class="bi bi-heart"></i>
-
                         </button>
 
                     </div>
 
-
                     <div class="p-4">
 
-                        <h4 class="text-primary fw-bold">
-                            ₹1,50,00,000
-                        </h4>
+                        <h4 class="text-primary fw-bold">₹1,50,00,000</h4>
 
-                        <h5 class="mt-2">
-                            Premium Luxury Villa
-                        </h5>
+                        <h5 class="mt-2">Premium Luxury Villa</h5>
 
                         <p class="text-muted">
-                            <i class="bi bi-geo-alt"></i>
-                            Noida, India
+                            <i class="bi bi-geo-alt"></i> Noida, India
                         </p>
 
                         <div class="d-flex justify-content-between text-muted border-top pt-3">
 
-                            <span>
-                                <i class="bi bi-house"></i>
-                                5 Beds
-                            </span>
-
-                            <span>
-                                <i class="bi bi-droplet"></i>
-                                4 Baths
-                            </span>
-
-                            <span>
-                                <i class="bi bi-arrows-fullscreen"></i>
-                                3500 sqft
-                            </span>
+                            <span><i class="bi bi-house"></i> 5 Beds</span>
+                            <span><i class="bi bi-droplet"></i> 4 Baths</span>
+                            <span><i class="bi bi-arrows-fullscreen"></i> 3500 sqft</span>
 
                         </div>
 
                         <button class="btn btn-primary w-100 mt-3"
-                                onclick="viewProperty('Premium Luxury Villa','₹1,50,00,000','Noida, India','5 Bedrooms, 4 Bathrooms, 3500 sqft')">
-
+                            onclick="viewProperty('Premium Luxury Villa','₹1,50,00,000','Noida, India','5 Bedrooms, 4 Bathrooms, 3500 sqft')">
                             View Details
-
                         </button>
 
                     </div>
@@ -652,75 +482,47 @@
             </div>
 
 
-
             <!-- PROPERTY 4 -->
 
             <div class="col-md-6 col-lg-4 property-item"
-                 data-category="house"
-                 data-location="jaipur"
-                 data-price="4500000">
+                data-category="house" data-location="jaipur" data-price="4500000">
 
                 <div class="property-card bg-white rounded-4 shadow-sm">
 
                     <div class="property-image">
 
                         <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80"
-                             class="img-fluid"
-                             alt="Beautiful house">
+                            class="img-fluid" alt="Beautiful house">
 
-                        <span class="property-badge">
-                            For Sale
-                        </span>
+                        <span class="property-badge">For Sale</span>
 
-                        <button class="favorite-btn"
-                                onclick="toggleFavorite(this)">
-
+                        <button class="favorite-btn" onclick="toggleFavorite(this)">
                             <i class="bi bi-heart"></i>
-
                         </button>
 
                     </div>
 
-
                     <div class="p-4">
 
-                        <h4 class="text-primary fw-bold">
-                            ₹45,00,000
-                        </h4>
+                        <h4 class="text-primary fw-bold">₹45,00,000</h4>
 
-                        <h5 class="mt-2">
-                            Beautiful Family Home
-                        </h5>
+                        <h5 class="mt-2">Beautiful Family Home</h5>
 
                         <p class="text-muted">
-                            <i class="bi bi-geo-alt"></i>
-                            Jaipur, India
+                            <i class="bi bi-geo-alt"></i> Jaipur, India
                         </p>
 
                         <div class="d-flex justify-content-between text-muted border-top pt-3">
 
-                            <span>
-                                <i class="bi bi-house"></i>
-                                3 Beds
-                            </span>
-
-                            <span>
-                                <i class="bi bi-droplet"></i>
-                                2 Baths
-                            </span>
-
-                            <span>
-                                <i class="bi bi-arrows-fullscreen"></i>
-                                1600 sqft
-                            </span>
+                            <span><i class="bi bi-house"></i> 3 Beds</span>
+                            <span><i class="bi bi-droplet"></i> 2 Baths</span>
+                            <span><i class="bi bi-arrows-fullscreen"></i> 1600 sqft</span>
 
                         </div>
 
                         <button class="btn btn-primary w-100 mt-3"
-                                onclick="viewProperty('Beautiful Family Home','₹45,00,000','Jaipur, India','3 Bedrooms, 2 Bathrooms, 1600 sqft')">
-
+                            onclick="viewProperty('Beautiful Family Home','₹45,00,000','Jaipur, India','3 Bedrooms, 2 Bathrooms, 1600 sqft')">
                             View Details
-
                         </button>
 
                     </div>
@@ -730,75 +532,47 @@
             </div>
 
 
-
             <!-- PROPERTY 5 -->
 
             <div class="col-md-6 col-lg-4 property-item"
-                 data-category="apartment"
-                 data-location="delhi"
-                 data-price="25000">
+                data-category="apartment" data-location="delhi" data-price="25000">
 
                 <div class="property-card bg-white rounded-4 shadow-sm">
 
                     <div class="property-image">
 
                         <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80"
-                             class="img-fluid"
-                             alt="Apartment for rent">
+                            class="img-fluid" alt="Apartment for rent">
 
-                        <span class="property-badge">
-                            For Rent
-                        </span>
+                        <span class="property-badge">For Rent</span>
 
-                        <button class="favorite-btn"
-                                onclick="toggleFavorite(this)">
-
+                        <button class="favorite-btn" onclick="toggleFavorite(this)">
                             <i class="bi bi-heart"></i>
-
                         </button>
 
                     </div>
 
-
                     <div class="p-4">
 
-                        <h4 class="text-primary fw-bold">
-                            ₹25,000 / Month
-                        </h4>
+                        <h4 class="text-primary fw-bold">₹25,000 / Month</h4>
 
-                        <h5 class="mt-2">
-                            Stylish City Apartment
-                        </h5>
+                        <h5 class="mt-2">Stylish City Apartment</h5>
 
                         <p class="text-muted">
-                            <i class="bi bi-geo-alt"></i>
-                            Delhi, India
+                            <i class="bi bi-geo-alt"></i> Delhi, India
                         </p>
 
                         <div class="d-flex justify-content-between text-muted border-top pt-3">
 
-                            <span>
-                                <i class="bi bi-house"></i>
-                                2 Beds
-                            </span>
-
-                            <span>
-                                <i class="bi bi-droplet"></i>
-                                2 Baths
-                            </span>
-
-                            <span>
-                                <i class="bi bi-arrows-fullscreen"></i>
-                                1200 sqft
-                            </span>
+                            <span><i class="bi bi-house"></i> 2 Beds</span>
+                            <span><i class="bi bi-droplet"></i> 2 Baths</span>
+                            <span><i class="bi bi-arrows-fullscreen"></i> 1200 sqft</span>
 
                         </div>
 
                         <button class="btn btn-primary w-100 mt-3"
-                                onclick="viewProperty('Stylish City Apartment','₹25,000 / Month','Delhi, India','2 Bedrooms, 2 Bathrooms, 1200 sqft')">
-
+                            onclick="viewProperty('Stylish City Apartment','₹25,000 / Month','Delhi, India','2 Bedrooms, 2 Bathrooms, 1200 sqft')">
                             View Details
-
                         </button>
 
                     </div>
@@ -808,75 +582,47 @@
             </div>
 
 
-
             <!-- PROPERTY 6 -->
 
             <div class="col-md-6 col-lg-4 property-item"
-                 data-category="villa"
-                 data-location="manali"
-                 data-price="35000">
+                data-category="villa" data-location="manali" data-price="35000">
 
                 <div class="property-card bg-white rounded-4 shadow-sm">
 
                     <div class="property-image">
 
                         <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=800&q=80"
-                             class="img-fluid"
-                             alt="Beautiful holiday villa">
+                            class="img-fluid" alt="Beautiful holiday villa">
 
-                        <span class="property-badge">
-                            For Rent
-                        </span>
+                        <span class="property-badge">For Rent</span>
 
-                        <button class="favorite-btn"
-                                onclick="toggleFavorite(this)">
-
+                        <button class="favorite-btn" onclick="toggleFavorite(this)">
                             <i class="bi bi-heart"></i>
-
                         </button>
 
                     </div>
 
-
                     <div class="p-4">
 
-                        <h4 class="text-primary fw-bold">
-                            ₹35,000 / Month
-                        </h4>
+                        <h4 class="text-primary fw-bold">₹35,000 / Month</h4>
 
-                        <h5 class="mt-2">
-                            Mountain View Villa
-                        </h5>
+                        <h5 class="mt-2">Mountain View Villa</h5>
 
                         <p class="text-muted">
-                            <i class="bi bi-geo-alt"></i>
-                            Manali, India
+                            <i class="bi bi-geo-alt"></i> Manali, India
                         </p>
 
                         <div class="d-flex justify-content-between text-muted border-top pt-3">
 
-                            <span>
-                                <i class="bi bi-house"></i>
-                                3 Beds
-                            </span>
-
-                            <span>
-                                <i class="bi bi-droplet"></i>
-                                3 Baths
-                            </span>
-
-                            <span>
-                                <i class="bi bi-arrows-fullscreen"></i>
-                                2200 sqft
-                            </span>
+                            <span><i class="bi bi-house"></i> 3 Beds</span>
+                            <span><i class="bi bi-droplet"></i> 3 Baths</span>
+                            <span><i class="bi bi-arrows-fullscreen"></i> 2200 sqft</span>
 
                         </div>
 
                         <button class="btn btn-primary w-100 mt-3"
-                                onclick="viewProperty('Mountain View Villa','₹35,000 / Month','Manali, India','3 Bedrooms, 3 Bathrooms, 2200 sqft')">
-
+                            onclick="viewProperty('Mountain View Villa','₹35,000 / Month','Manali, India','3 Bedrooms, 3 Bathrooms, 2200 sqft')">
                             View Details
-
                         </button>
 
                     </div>
@@ -884,7 +630,6 @@
                 </div>
 
             </div>
-
 
         </div>
 
@@ -894,21 +639,16 @@
         <div class="text-center mt-4">
 
             <p id="noProperties" class="text-danger d-none">
-
                 No properties found. Please try another search.
-
             </p>
 
         </div>
 
-
         <div class="text-center mt-5">
 
             <button class="btn btn-outline-primary rounded-pill px-5"
-                    onclick="filterCategory('all')">
-
+                onclick="filterCategory('all')">
                 View All Properties
-
             </button>
 
         </div>
@@ -916,7 +656,6 @@
     </div>
 
 </section>
-
 
 
 <!-- ================= ABOUT SECTION ================= -->
@@ -927,36 +666,29 @@
 
         <div class="row align-items-center g-5">
 
-
             <div class="col-lg-6">
 
                 <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80"
-                     class="img-fluid rounded-4"
-                     alt="Dream home interior">
+                    class="img-fluid rounded-4"
+                    alt="Dream home interior">
 
             </div>
 
-
             <div class="col-lg-6">
 
-                <span class="text-primary fw-semibold">
-                    ABOUT DREAMNEST
-                </span>
+                <span class="text-primary fw-semibold">ABOUT DREAMNEST</span>
 
                 <h2 class="fw-bold mt-3">
                     We Help You Find The Perfect Place To Live
                 </h2>
 
                 <p class="text-muted mt-3">
-
                     At DreamNest, we believe every person deserves
                     a beautiful place to call home.
 
                     Our platform makes finding your dream property
                     simple, convenient and enjoyable.
-
                 </p>
-
 
                 <div class="mt-4">
 
@@ -982,13 +714,6 @@
 
                 </div>
 
-
-                <a href="#contact" class="btn btn-primary rounded-pill px-4 mt-3">
-
-                    Contact Us
-
-                </a>
-
             </div>
 
         </div>
@@ -998,22 +723,17 @@
 </section>
 
 
-
 <!-- ================= SERVICES SECTION ================= -->
 
-<section class="py-5 bg-light">
+<section id="services" class="py-5 bg-light">
 
     <div class="container">
 
         <div class="text-center mb-5">
 
-            <span class="text-primary fw-semibold">
-                OUR SERVICES
-            </span>
+            <span class="text-primary fw-semibold">OUR SERVICES</span>
 
-            <h2 class="fw-bold mt-2">
-                What We Offer
-            </h2>
+            <h2 class="fw-bold mt-2">What We Offer</h2>
 
             <p class="text-muted">
                 Everything you need for your property journey.
@@ -1021,9 +741,7 @@
 
         </div>
 
-
         <div class="row g-4">
-
 
             <div class="col-md-4">
 
@@ -1031,21 +749,16 @@
 
                     <i class="bi bi-house-check fs-1 text-primary"></i>
 
-                    <h5 class="mt-3">
-                        Buy Property
-                    </h5>
+                    <h5 class="mt-3">Buy Property</h5>
 
                     <p class="text-muted">
-
                         Explore a wide range of properties
                         and find your perfect home.
-
                     </p>
 
                 </div>
 
             </div>
-
 
             <div class="col-md-4">
 
@@ -1053,21 +766,16 @@
 
                     <i class="bi bi-key fs-1 text-primary"></i>
 
-                    <h5 class="mt-3">
-                        Rent Property
-                    </h5>
+                    <h5 class="mt-3">Rent Property</h5>
 
                     <p class="text-muted">
-
                         Discover comfortable homes and
                         apartments for rent.
-
                     </p>
 
                 </div>
 
             </div>
-
 
             <div class="col-md-4">
 
@@ -1075,15 +783,11 @@
 
                     <i class="bi bi-person-check fs-1 text-primary"></i>
 
-                    <h5 class="mt-3">
-                        Property Consultation
-                    </h5>
+                    <h5 class="mt-3">Property Consultation</h5>
 
                     <p class="text-muted">
-
                         Get expert guidance to make
                         the right property decision.
-
                     </p>
 
                 </div>
@@ -1095,7 +799,6 @@
     </div>
 
 </section>
-
 
 
 <!-- ================= TESTIMONIAL SECTION ================= -->
@@ -1106,104 +809,66 @@
 
         <div class="text-center mb-5">
 
-            <span class="text-primary fw-semibold">
-                TESTIMONIALS
-            </span>
+            <span class="text-primary fw-semibold">TESTIMONIALS</span>
 
-            <h2 class="fw-bold mt-2">
-                What Our Clients Say
-            </h2>
+            <h2 class="fw-bold mt-2">What Our Clients Say</h2>
 
         </div>
-
 
         <div class="row g-4">
 
-
             <div class="col-md-4">
 
                 <div class="testimonial-card p-4 rounded-4 shadow-sm">
 
-                    <div class="text-warning mb-3">
-
-                        ★★★★★
-
-                    </div>
+                    <div class="text-warning mb-3">★★★★★</div>
 
                     <p class="text-muted">
-
                         "DreamNest made finding my dream home
                         very easy. The property options were amazing."
-
                     </p>
 
-                    <h6 class="fw-bold mt-3">
-                        Priya Sharma
-                    </h6>
+                    <h6 class="fw-bold mt-3">Priya Sharma</h6>
 
-                    <small class="text-muted">
-                        Delhi
-                    </small>
+                    <small class="text-muted">Delhi</small>
 
                 </div>
 
             </div>
 
-
             <div class="col-md-4">
 
                 <div class="testimonial-card p-4 rounded-4 shadow-sm">
 
-                    <div class="text-warning mb-3">
-
-                        ★★★★★
-
-                    </div>
+                    <div class="text-warning mb-3">★★★★★</div>
 
                     <p class="text-muted">
-
                         "The website is simple to use and
                         the property details are very helpful."
-
                     </p>
 
-                    <h6 class="fw-bold mt-3">
-                        Rahul Verma
-                    </h6>
+                    <h6 class="fw-bold mt-3">Rahul Verma</h6>
 
-                    <small class="text-muted">
-                        Gurgaon
-                    </small>
+                    <small class="text-muted">Gurgaon</small>
 
                 </div>
 
             </div>
-
 
             <div class="col-md-4">
 
                 <div class="testimonial-card p-4 rounded-4 shadow-sm">
 
-                    <div class="text-warning mb-3">
-
-                        ★★★★★
-
-                    </div>
+                    <div class="text-warning mb-3">★★★★★</div>
 
                     <p class="text-muted">
-
                         "I found a beautiful apartment
                         for rent through DreamNest."
-
                     </p>
 
-                    <h6 class="fw-bold mt-3">
-                        Neha Singh
-                    </h6>
+                    <h6 class="fw-bold mt-3">Neha Singh</h6>
 
-                    <small class="text-muted">
-                        Noida
-                    </small>
+                    <small class="text-muted">Noida</small>
 
                 </div>
 
@@ -1214,208 +879,46 @@
     </div>
 
 </section>
-
-
-
-<!-- ================= CONTACT SECTION ================= -->
-
-<section id="contact" class="py-5 bg-light">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <span class="text-primary fw-semibold">
-                CONTACT US
-            </span>
-
-            <h2 class="fw-bold mt-2">
-                Let's Find Your Dream Property
-            </h2>
-
-            <p class="text-muted">
-
-                Have questions? Send us a message.
-
-            </p>
-
-        </div>
-
-
-        <div class="row justify-content-center">
-
-            <div class="col-lg-8">
-
-                <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm">
-
-                    <form id="contactForm">
-
-
-                        <div class="row g-3">
-
-
-                            <div class="col-md-6">
-
-                                <label class="form-label">
-                                    Your Name
-                                </label>
-
-                                <input type="text"
-                                       class="form-control"
-                                       id="contactName"
-                                       placeholder="Enter your name"
-                                       required>
-
-                            </div>
-
-
-                            <div class="col-md-6">
-
-                                <label class="form-label">
-                                    Email Address
-                                </label>
-
-                                <input type="email"
-                                       class="form-control"
-                                       id="contactEmail"
-                                       placeholder="Enter your email"
-                                       required>
-
-                            </div>
-
-
-                            <div class="col-md-6">
-
-                                <label class="form-label">
-                                    Phone Number
-                                </label>
-
-                                <input type="tel"
-                                       class="form-control"
-                                       id="contactPhone"
-                                       placeholder="Enter phone number"
-                                       required>
-
-                            </div>
-
-
-                            <div class="col-md-6">
-
-                                <label class="form-label">
-                                    Interested In
-                                </label>
-
-                                <select class="form-select"
-                                        id="contactInterest"
-                                        required>
-
-                                    <option value="">
-                                        Select Property
-                                    </option>
-
-                                    <option value="Buy Property">
-                                        Buy Property
-                                    </option>
-
-                                    <option value="Rent Property">
-                                        Rent Property
-                                    </option>
-
-                                    <option value="Sell Property">
-                                        Sell Property
-                                    </option>
-
-                                    <option value="Other">
-                                        Other
-                                    </option>
-
-                                </select>
-
-                            </div>
-
-
-                            <div class="col-12">
-
-                                <label class="form-label">
-                                    Your Message
-                                </label>
-
-                                <textarea class="form-control"
-                                          id="contactMessage"
-                                          rows="5"
-                                          placeholder="Write your message..."
-                                          required></textarea>
-
-                            </div>
-
-
-                            <div class="col-12">
-
-                                <button type="submit"
-                                        class="btn btn-primary w-100 py-3">
-
-                                    Send Message
-
-                                </button>
-
-                            </div>
-
-                        </div>
-
-                    </form>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
 
 
 <!-- ================= FOOTER ================= -->
 
-<footer class="footer-section bg-dark text-white py-5">
+<footer class="footer-section">
 
-    <div class="container">
+    <div class="container py-5">
 
         <div class="row g-4">
 
+            <!-- Logo and About -->
 
             <div class="col-md-4">
 
-                <h3 class="fw-bold">
-
-                    <span class="text-primary">Dream</span>Nest
-
+                <h3 class="fw-bold text-white">
+                    <i class="bi bi-house-heart-fill me-2"></i>DreamNest
                 </h3>
 
                 <p class="text-white-50 mt-3">
-
                     Find your dream home with DreamNest.
-                    Your perfect property journey starts here.
-
+                    We help you discover the perfect property
+                    for your needs.
                 </p>
 
                 <div class="social-links mt-3">
 
-                    <a href="#" class="text-white me-3">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
                         <i class="bi bi-facebook"></i>
                     </a>
 
-                    <a href="#" class="text-white me-3">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
                         <i class="bi bi-instagram"></i>
                     </a>
 
-                    <a href="#" class="text-white me-3">
-                        <i class="bi bi-twitter-x"></i>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-linkedin"></i>
                     </a>
 
-                    <a href="#" class="text-white">
-                        <i class="bi bi-linkedin"></i>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-youtube"></i>
                     </a>
 
                 </div>
@@ -1423,122 +926,51 @@
             </div>
 
 
-            <div class="col-md-2">
+            <!-- Quick Links -->
 
-                <h5 class="fw-bold">
-                    Quick Links
-                </h5>
+            <div class="col-md-4">
+
+                <h5 class="fw-bold text-white">Quick Links</h5>
 
                 <ul class="list-unstyled mt-3">
 
-                    <li class="mb-2">
-                        <a href="#home" class="text-white-50 text-decoration-none">
-                            Home
-                        </a>
-                    </li>
-
-                    <li class="mb-2">
-                        <a href="#properties" class="text-white-50 text-decoration-none">
-                            Properties
-                        </a>
-                    </li>
-
-                    <li class="mb-2">
-                        <a href="#about" class="text-white-50 text-decoration-none">
-                            About
-                        </a>
-                    </li>
-
-                    <li class="mb-2">
-                        <a href="#contact" class="text-white-50 text-decoration-none">
-                            Contact
-                        </a>
-                    </li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#services">Services</a></li>
 
                 </ul>
 
             </div>
 
 
-            <div class="col-md-3">
+            <!-- Property Categories -->
 
-                <h5 class="fw-bold">
-                    Contact Information
-                </h5>
+            <div class="col-md-4">
 
-                <p class="text-white-50 mt-3">
+                <h5 class="fw-bold text-white">Property Categories</h5>
 
-                    <i class="bi bi-geo-alt me-2"></i>
-                    New Delhi, India
+                <ul class="list-unstyled mt-3">
 
-                </p>
+                    <li><a href="#properties">Houses</a></li>
+                    <li><a href="#properties">Apartments</a></li>
+                    <li><a href="#properties">Luxury Villas</a></li>
+                    <li><a href="#properties">Rental Properties</a></li>
 
-                <p class="text-white-50">
-
-                    <i class="bi bi-envelope me-2"></i>
-                    hello@dreamnest.com
-
-                </p>
-
-                <p class="text-white-50">
-
-                    <i class="bi bi-telephone me-2"></i>
-                    +91 98765 43210
-
-                </p>
-
-            </div>
-
-
-            <div class="col-md-3">
-
-                <h5 class="fw-bold">
-                    Newsletter
-                </h5>
-
-                <p class="text-white-50 mt-3">
-
-                    Subscribe for property updates.
-
-                </p>
-
-                <form id="newsletterForm">
-
-                    <div class="input-group">
-
-                        <input type="email"
-                               class="form-control"
-                               id="newsletterEmail"
-                               placeholder="Your email"
-                               required>
-
-                        <button class="btn btn-primary"
-                                type="submit">
-
-                            <i class="bi bi-send"></i>
-
-                        </button>
-
-                    </div>
-
-                </form>
+                </ul>
 
             </div>
 
         </div>
 
-
         <hr class="border-secondary mt-5">
-
 
         <div class="text-center text-white-50">
 
             <p class="mb-0">
-
-                © <span id="currentYear">2026</span>
-                DreamNest Real Estate.
+                © <span id="currentYear"></span> DreamNest Real Estate.
                 All Rights Reserved.
-
             </p>
 
         </div>
@@ -1548,60 +980,11 @@
 </footer>
 
 
+<!-- BACK TO TOP BUTTON -->
 
-<!-- ================= PROPERTY DETAILS MODAL ================= -->
-
-<div class="modal fade" id="propertyModal" tabindex="-1">
-
-    <div class="modal-dialog modal-dialog-centered">
-
-        <div class="modal-content rounded-4">
-
-            <div class="modal-header">
-
-                <h5 class="modal-title fw-bold" id="modalTitle">
-                    Property Details
-                </h5>
-
-                <button type="button"
-                        class="btn-close"
-                        data-bs-dismiss="modal">
-
-                </button>
-
-            </div>
-
-
-            <div class="modal-body">
-
-                <h3 class="text-primary fw-bold" id="modalPrice">
-                    ₹0
-                </h3>
-
-                <p class="text-muted" id="modalLocation">
-                    Location
-                </p>
-
-                <p id="modalDescription">
-                    Property description
-                </p>
-
-                <a href="#contact"
-                   class="btn btn-primary w-100"
-                   data-bs-dismiss="modal">
-
-                    Contact Agent
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-
+<button id="backToTop" title="Back to Top">
+    <i class="bi bi-arrow-up"></i>
+</button>
 
 
 <!-- ================= JAVASCRIPT ================= -->
@@ -1611,5 +994,4 @@
 <script src="script1.js"></script>
 
 </body>
-
 </html>
